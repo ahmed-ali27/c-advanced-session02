@@ -1,0 +1,16 @@
+F:\cSharp\Projects\Advanced C#01\Advanced C#\bin\Debug\net10.0\Advanced C#.exe
+F:\cSharp\Projects\Advanced C#01\Advanced C#\bin\Debug\net10.0\Advanced C#.deps.json
+F:\cSharp\Projects\Advanced C#01\Advanced C#\bin\Debug\net10.0\Advanced C#.runtimeconfig.json
+F:\cSharp\Projects\Advanced C#01\Advanced C#\bin\Debug\net10.0\Advanced C#.runtimeconfig.dev.json
+F:\cSharp\Projects\Advanced C#01\Advanced C#\bin\Debug\net10.0\Advanced C#.dll
+F:\cSharp\Projects\Advanced C#01\Advanced C#\bin\Debug\net10.0\Advanced C#.pdb
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\Advanced C#.GeneratedMSBuildEditorConfig.editorconfig
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\Advanced C#.AssemblyInfoInputs.cache
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\Advanced C#.AssemblyInfo.cs
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\Advanced C#.csproj.CoreCompileInputs.cache
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\Advanced C#.dll
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\refint\Advanced C#.dll
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\Advanced C#.pdb
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\Advanced C#.genruntimeconfig.cache
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\ref\Advanced C#.dll
+F:\cSharp\Projects\Advanced C#01\Advanced C#\obj\Debug\net10.0\Advanced.48E80C75.Up2Date
