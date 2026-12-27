@@ -1,0 +1,16 @@
+F:\cSharp\Projects\ShopMaster01\ShopMaster\bin\Debug\net10.0\ShopMaster.exe
+F:\cSharp\Projects\ShopMaster01\ShopMaster\bin\Debug\net10.0\ShopMaster.deps.json
+F:\cSharp\Projects\ShopMaster01\ShopMaster\bin\Debug\net10.0\ShopMaster.runtimeconfig.json
+F:\cSharp\Projects\ShopMaster01\ShopMaster\bin\Debug\net10.0\ShopMaster.runtimeconfig.dev.json
+F:\cSharp\Projects\ShopMaster01\ShopMaster\bin\Debug\net10.0\ShopMaster.dll
+F:\cSharp\Projects\ShopMaster01\ShopMaster\bin\Debug\net10.0\ShopMaster.pdb
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ShopMaster.GeneratedMSBuildEditorConfig.editorconfig
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ShopMaster.AssemblyInfoInputs.cache
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ShopMaster.AssemblyInfo.cs
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ShopMaster.csproj.CoreCompileInputs.cache
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ShopMaster.dll
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\refint\ShopMaster.dll
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ShopMaster.pdb
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ShopMaster.genruntimeconfig.cache
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ref\ShopMaster.dll
+F:\cSharp\Projects\ShopMaster01\ShopMaster\obj\Debug\net10.0\ShopMaster.csproj.Up2Date
